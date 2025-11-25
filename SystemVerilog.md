@@ -30,7 +30,7 @@ function [return_type] function_name (input 타입 변수명, ...); <br/>
        // 실행 구문<br/>
     return 값;<br/>
 endfunction<br/>
-![alt](https://claude.ai/api/28a00c41-6ff6-4b19-bffb-8964a49f5a3b/files/42e1056e-b099-4c26-a722-b315c7c73ece/preview)
+![asd](https://claude.ai/api/28a00c41-6ff6-4b19-bffb-8964a49f5a3b/files/42e1056e-b099-4c26-a722-b315c7c73ece/preview)
 ## task
 > “시간 흐름이 필요한 동작용”
 
