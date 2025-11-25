@@ -1,6 +1,6 @@
 
 #  Verification method 
->- BMP file format
+>## BMP file format
 
 # coding_skill
 
