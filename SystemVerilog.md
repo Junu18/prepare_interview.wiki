@@ -2,5 +2,7 @@
 
 ## odd / even 
 > line buffer
+>> line buffer
+- line buffer
 
 # concept
