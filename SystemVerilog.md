@@ -11,3 +11,15 @@ image.bmp
 ## odd / even 
 > line buffer
 
+
+
+
+
+
+
+
+
+# code_grammar
+
+## function 
+### struncture
