@@ -1,4 +1,4 @@
-# 개념
+# Concept
 
 > BRAM
 >-
