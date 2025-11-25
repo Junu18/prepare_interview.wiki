@@ -26,6 +26,10 @@
 ## function 
 > "지연 없이 바로 결과 내는 연산용” / call 즉시 return 
 ### structure
+function [return_type] function_name (input 타입 변수명, ...); <br/>
+       // 실행 구문<br/>
+    return 값;<br/>
+endfunction<br/>
 
 ## task
 > “시간 흐름이 필요한 동작용”
