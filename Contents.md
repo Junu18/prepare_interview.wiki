@@ -1,6 +1,6 @@
 #  < Concept >
 
-> BRAM - (Block ram) - FPGA 내부 고정 하드웨어
+> BRAM(Block ram) - FPGA 내부 고정 하드웨어
 >-
 
  - FPGA가 내부에 이미 만든 “메모리 블록 IP” 
