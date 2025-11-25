@@ -2,8 +2,10 @@
 #  [Verification method]
 >## BMP file format
 >-  SystemVerilog의 파일 입출력 기능을 활용하면, 소프트웨어처럼 **중간 결과를 파일로 덤프하고 분석** 하는 게 가능
-ex) image_data verfication
-image.bmp
+>- 이 개념을 통해 어떤 데이터든 헤더랑 데이터를 분리해서 내가 원하는 데이터만 갖고 검증 할 수 있다는 것을 깨달음
+>- 1.분리: 헤더 제거 → 순수 데이터 /   2.처리: 내 로직으로 변환/검증 /   3.재구성: 헤더 추가 → 표준 포맷으로 저장
+>- ex) image_data verfication / image.bmp
+
 
 
 # [coding_skill]
@@ -22,4 +24,9 @@ image.bmp
 # [code_grammar]
 
 ## function 
-### struncture
+> "지연 없이 바로 결과 내는 연산용”
+### structure
+
+## task
+> “시간 흐름이 필요한 동작용”
+
