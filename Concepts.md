@@ -1,4 +1,4 @@
-#  < Concept >
+#  RAM
 
 > BRAM(Block ram)
 >-
