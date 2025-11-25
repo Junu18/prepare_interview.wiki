@@ -24,7 +24,7 @@
 # [code_grammar]
 
 ## function 
-> "지연 없이 바로 결과 내는 연산용”
+> "지연 없이 바로 결과 내는 연산용” / call 즉시 return 
 ### structure
 
 ## task
