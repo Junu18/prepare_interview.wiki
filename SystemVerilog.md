@@ -1,5 +1,6 @@
-# coding_skill
+# <coding_skill>
 
 ## odd / even 
+> line buffer
 
 # concept
