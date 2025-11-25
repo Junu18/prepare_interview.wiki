@@ -6,4 +6,5 @@
 - line buffer\
 :line
 
-# concept
+# <Verification Method>
+
